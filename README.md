@@ -13,5 +13,6 @@ problems within each domain.
 - Hashing Algorithm: bcrypt with automatic salting
 - streamlit for login page and homePage.
 - Excel file for cyber security
-- brcyt
+- bcrypt
 - Pandas
+- Python
